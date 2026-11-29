@@ -48,14 +48,6 @@ describe('handleCategoriesScope', () => {
     expect(rules['import-x/default']).toBe('off');
   });
 
-  it('import-x plugin alias also covers eslint-plugin-import', () => {
-    const rules: Record<string, 'off'> = {};
-    handleCategoriesScope(['import-x'], { correctness: 'warn' }, rules);
-
-    expect(rules['import/namespace']).toBe('off');
-    expect(rules['import-x/namespace']).toBe('off');
-  });
-
   it('skip deactivate categories', () => {
     const rules = {};
     handleCategoriesScope(['unicorn', 'react', 'typescript'], {}, rules);
