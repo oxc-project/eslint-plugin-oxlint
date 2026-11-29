@@ -188,6 +188,9 @@ exports[`contains all the oxlint rules 1`] = `
   "@typescript-eslint/no-for-in-array": [
     0,
   ],
+  "@typescript-eslint/no-generated-empty-object-type": [
+    0,
+  ],
   "@typescript-eslint/no-implied-eval": [
     0,
   ],
@@ -293,7 +296,13 @@ exports[`contains all the oxlint rules 1`] = `
   "@typescript-eslint/no-unsafe-call": [
     0,
   ],
+  "@typescript-eslint/no-unsafe-class-instance-assignment": [
+    0,
+  ],
   "@typescript-eslint/no-unsafe-declaration-merging": [
+    0,
+  ],
+  "@typescript-eslint/no-unsafe-enum-assignment": [
     0,
   ],
   "@typescript-eslint/no-unsafe-enum-comparison": [
@@ -1176,19 +1185,7 @@ exports[`contains all the oxlint rules 1`] = `
     0,
     {
       "capIsNew": true,
-      "capIsNewExceptions": [
-        "Array",
-        "Boolean",
-        "Date",
-        "Error",
-        "Function",
-        "Number",
-        "Object",
-        "RegExp",
-        "String",
-        "Symbol",
-        "BigInt",
-      ],
+      "capIsNewExceptions": [],
       "newIsCap": true,
       "newIsCapExceptions": [],
       "properties": true,

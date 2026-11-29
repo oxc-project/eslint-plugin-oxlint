@@ -1,6 +1,6 @@
 {
   "name": "eslint-plugin-oxlint",
-  "version": "1.85.0",
+  "version": "1.95.0",
   "description": "Turn off all rules already supported by oxlint",
   "keywords": [
     "eslint",
@@ -19,7 +19,8 @@
     "dist",
     "src",
     "!**/*.snap",
-    "!**/*.spec.ts"
+    "!**/*.spec.ts",
+    "!**/__fixtures__/**"
   ],
   "type": "module",
   "types": "./dist/index.d.ts",
@@ -57,18 +58,19 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@oxc-node/core": "^0.1.0",
+    "@oxc-node/core": "^1.0.0",
     "@types/node": "^25.5.0",
-    "@vitest/coverage-v8": "^4.1.0",
+    "@vitest/coverage-v8": "catalog:",
     "eslint": "^10.0.3",
-    "eslint-plugin-unicorn": "^72.0.0",
     "jiti": "^2.6.1",
+    "oxlint-tsgolint": "^7.0.2008",
     "scule": "^1.3.0",
     "typescript-eslint": "^8.57.1",
-    "vite-plus": "catalog:"
+    "vite-plus": "catalog:",
+    "vitest": "catalog:"
   },
   "peerDependencies": {
-    "oxlint": "~1.85.0"
+    "oxlint": "~1.95.0"
   },
-  "packageManager": "pnpm@11.24.0"
+  "packageManager": "pnpm@12.10.1"
 }

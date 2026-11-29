@@ -1,5 +1,4 @@
 import {
-  oxlintConfigMeta,
   type BuildFromOxlintConfigOptions,
   type EslintPluginOxlintConfig,
   type OxlintConfig,
@@ -19,8 +18,7 @@ import {
   readExtendsConfigsFromConfig,
   resolveRelativeExtendsPaths,
 } from './extends.js';
-import { getConfigContent } from './utilities.js';
-import path from 'node:path';
+import { getConfigContent, getJsoncContent } from './loader.js';
 
 /**
  * builds turned off rules, which are supported by oxlint.
@@ -90,26 +88,36 @@ export const buildFromOxlintConfig = (
 
 /**
  * builds turned off rules, which are supported by oxlint.
- * It accepts an filepath to the .oxlintrc.json file.
+ * It accepts a filepath to the .oxlintrc.json file.
  *
- * It the .oxlintrc.json file could not be found or parsed,
- * no rules will be deactivated and an error to `console.error` will be emitted
+ * If the .oxlintrc.json file could not be found or parsed,
+ * an error will be thrown.
+ *
+ * Does only work with JSON / JSONC files.
+ * @deprecated Use `buildFromConfigFile` instead.
  */
 export const buildFromOxlintConfigFile = (
   oxlintConfigFile: string,
   options: BuildFromOxlintConfigOptions = {}
 ): EslintPluginOxlintConfig[] => {
-  const config = getConfigContent(oxlintConfigFile);
+  const config = getJsoncContent(oxlintConfigFile);
+  return buildFromOxlintConfig(config, options);
+};
 
-  // we could not parse form the file, do not build with default values
-  // we can not be sure if the setup is right
-  if (config === undefined) {
-    return [];
-  }
-
-  config[oxlintConfigMeta] = {
-    filePath: path.resolve(oxlintConfigFile),
-  };
-
+/**
+ * builds turned off rules, which are supported by oxlint.
+ * It accepts a filepath to the oxlint/vite config file.
+ *
+ * If the config file could not be found or parsed, an error will be thrown.
+ *
+ * Does work with Oxlint JS / TS / JSON / JSONC configuration files.
+ * Does work with Vite-Plus configuration files (`vite.config.*`),
+ * which do not use function-based configurations.
+ */
+export const buildFromConfigFile = async (
+  oxlintConfigFile: string,
+  options: BuildFromOxlintConfigOptions = {}
+): Promise<EslintPluginOxlintConfig[]> => {
+  const config = await getConfigContent(oxlintConfigFile);
   return buildFromOxlintConfig(config, options);
 };
