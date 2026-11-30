@@ -846,6 +846,24 @@ exports[`contains all the oxlint rules 1`] = `
   "jest/padding-around-after-all-blocks": [
     0,
   ],
+  "jest/padding-around-after-each-blocks": [
+    0,
+  ],
+  "jest/padding-around-all": [
+    0,
+  ],
+  "jest/padding-around-before-all-blocks": [
+    0,
+  ],
+  "jest/padding-around-before-each-blocks": [
+    0,
+  ],
+  "jest/padding-around-describe-blocks": [
+    0,
+  ],
+  "jest/padding-around-expect-groups": [
+    0,
+  ],
   "jest/padding-around-test-blocks": [
     0,
   ],
@@ -991,6 +1009,9 @@ exports[`contains all the oxlint rules 1`] = `
     0,
   ],
   "jsdoc/require-returns-type": [
+    0,
+  ],
+  "jsdoc/require-template-description": [
     0,
   ],
   "jsdoc/require-throws-description": [
@@ -2686,6 +2707,24 @@ exports[`contains all the oxlint rules 1`] = `
     0,
   ],
   "vitest/padding-around-after-all-blocks": [
+    0,
+  ],
+  "vitest/padding-around-after-each-blocks": [
+    0,
+  ],
+  "vitest/padding-around-all": [
+    0,
+  ],
+  "vitest/padding-around-before-all-blocks": [
+    0,
+  ],
+  "vitest/padding-around-before-each-blocks": [
+    0,
+  ],
+  "vitest/padding-around-describe-blocks": [
+    0,
+  ],
+  "vitest/padding-around-expect-groups": [
     0,
   ],
   "vitest/padding-around-test-blocks": [
