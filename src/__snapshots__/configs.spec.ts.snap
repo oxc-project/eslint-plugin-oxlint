@@ -972,10 +972,19 @@ exports[`contains all the oxlint rules 1`] = `
   "jsdoc/implements-on-classes": [
     0,
   ],
+  "jsdoc/no-bad-blocks": [
+    0,
+  ],
   "jsdoc/no-blank-blocks": [
     0,
   ],
   "jsdoc/no-defaults": [
+    0,
+  ],
+  "jsdoc/require-asterisk-prefix": [
+    0,
+  ],
+  "jsdoc/require-hyphen-before-param-description": [
     0,
   ],
   "jsdoc/require-param": [
