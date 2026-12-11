@@ -609,6 +609,7 @@ const typescriptRules: Record<string, 'off'> = {
   '@typescript-eslint/no-restricted-imports': 'off',
   '@typescript-eslint/no-shadow': 'off',
   '@typescript-eslint/no-unused-expressions': 'off',
+  '@typescript-eslint/no-unused-private-class-members': 'off',
   '@typescript-eslint/no-unused-vars': 'off',
   '@typescript-eslint/no-use-before-define': 'off',
   '@typescript-eslint/no-useless-constructor': 'off',

@@ -326,6 +326,9 @@ exports[`contains all the oxlint rules 1`] = `
   "@typescript-eslint/no-unused-expressions": [
     0,
   ],
+  "@typescript-eslint/no-unused-private-class-members": [
+    0,
+  ],
   "@typescript-eslint/no-unused-vars": [
     0,
   ],
