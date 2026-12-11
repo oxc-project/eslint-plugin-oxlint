@@ -8,7 +8,7 @@ import configByScope from './generated/configs-by-scope.js';
 it('contains all the oxlint rules', async () => {
   const eslint = new ESLint(ESLintTestConfig);
   const config = await eslint.calculateConfigForFile('index.js');
-  expect(config.rules).toMatchSnapshot();
+  expect(config?.rules).toMatchSnapshot();
 });
 
 describe('nursery rules in configs', () => {
