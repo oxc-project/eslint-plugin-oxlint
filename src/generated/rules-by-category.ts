@@ -837,6 +837,7 @@ const correctnessRules: Record<string, 'off'> = {
   '@typescript-eslint/no-dupe-class-members': 'off',
   '@typescript-eslint/no-loss-of-precision': 'off',
   '@typescript-eslint/no-unused-expressions': 'off',
+  '@typescript-eslint/no-unused-private-class-members': 'off',
   '@typescript-eslint/no-unused-vars': 'off',
   'import-x/default': 'off',
   'import-x/namespace': 'off',

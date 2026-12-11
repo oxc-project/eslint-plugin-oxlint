@@ -51,6 +51,7 @@ export const typescriptRulesExtendEslintRules = [
   'no-restricted-imports',
   'no-shadow',
   'no-unused-expressions',
+  'no-unused-private-class-members',
   'no-unused-vars',
   'no-use-before-define',
   'no-useless-constructor',
